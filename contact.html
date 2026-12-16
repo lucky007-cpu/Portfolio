@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact – Lucas Laborie</title>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="./assets/style/style.css">
+<link rel="stylesheet" href="./assets/style/contact.css">
+</head>
+<body>
+<header class="nav">
+  <a href="./index.html" class="logo">PORTFOLIO - Lucas Laborie</a>
+  <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <nav id="menu">
+    <a href="./index.html">Accueil</a>
+    <a href="./competences_techniques.html">Compétences</a>
+    <a href="./projets.html">Projets</a>
+    <a href="./contact.html">Contact</a>
+  </nav>
+</header>
+<main>
+  <h1>Me contacter</h1>
+  <p class="lead">Une question, une proposition de stage ou d’alternance ? Écrivez-moi, je réponds en général sous 48 heures.</p>
+
+  <div class="contact-layout">
+    <section class="infos">
+      <h2>Mes coordonnées</h2>
+      <ul class="coords">
+        <li><i class="bi bi-envelope"></i><a href="mailto:lucaslaborie3@gmail.com">lucaslaborie3@gmail.com</a></li>
+        <li><i class="bi bi-telephone"></i><a href="tel:+33778329109">07 78 32 91 09</a></li>
+        <li><i class="bi bi-geo-alt"></i>Metz (57), Grand Est</li>
+        <li><i class="bi bi-github"></i><a href="https://github.com/lucky007/" target="_blank" rel="noopener">Mon Github</a></li>
+        <li><i class="bi bi-linkedin"></i><a href="https://www.linkedin.com/in/lucas-laborie/" target="_blank" rel="noopener">Mon LinkedIn</a></li>
+      </ul>
+      <a class="btn" href="./CV.pdf" download><i class="bi bi-download"></i> Télécharger mon CV</a>
+    </section>
+    <section>
+      <h2>Envoyer un message</h2>
+      <form id="form-contact" novalidate>
+        <label>Nom
+          <input name="nom" autocomplete="name" required>
+        </label>
+        <label>Adresse e-mail
+          <input name="email" type="email" autocomplete="email" required>
+        </label>
+        <label>Objet
+          <input name="objet" required>
+        </label>
+        <label>Message
+          <textarea name="message" rows="6" required></textarea>
+        </label>
+        <button class="btn" type="submit">Envoyer le message</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </div>
+</main>
+<footer>© <span id="year"></span> Lucas Laborie · BTS SIO SLAM · Campus Mewo Metz</footer>
+<script src="./assets/js/main.js"></script>
+<script src="./assets/js/contact.js"></script>
+</body>
+</html>

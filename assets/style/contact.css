@@ -1,0 +1,21 @@
+.contact-layout{display:grid;grid-template-columns:1fr 1.4fr;gap:5vw;align-items:start;margin-top:2rem}
+.coords{list-style:none;padding:0;margin-bottom:2rem;display:grid;gap:1rem}
+.coords li{display:flex;align-items:center;gap:.8rem}
+.coords i{color:var(--blue);font-size:1.3rem}
+.coords a{color:var(--ink)}
+.coords a:hover{color:var(--blue)}
+form{display:grid;gap:1rem}
+label{display:grid;gap:.3rem;font-weight:600}
+input,textarea{font:inherit;padding:.75rem;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:6px}
+input:focus,textarea:focus{border-color:var(--blue);outline:none}
+.error{border-color:#ff5c5c}
+form .btn{justify-self:start;border:0;cursor:pointer}
+#status{min-height:1.5em;color:var(--muted)}
+@media (max-width:760px){.contact-layout{grid-template-columns:1fr}}
+.infos .btn {
+  display: inline-flex;      /* l'icône et le texte sur la même ligne */
+  align-items: center;       /* alignés verticalement */
+  justify-content: center;
+  gap: .6rem;                /* espace entre l'icône et le texte */
+  width: 100%;               /* le bouton garde la taille de son contenu */
+}
