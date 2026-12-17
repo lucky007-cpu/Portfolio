@@ -168,7 +168,7 @@ p, .text {
 
 .links {
   display:grid;
-  grid-template-columns:repeat(3,1fr);
+  grid-template-columns:repeat(2,1fr);
   gap:1rem;
 }
 
@@ -275,5 +275,10 @@ footer {
   nav a
     {
       padding:1rem 4vw
+    }
+  #apropos
+    {
+      margin-top: 500px;
+      width: 100%;
     }
 }
